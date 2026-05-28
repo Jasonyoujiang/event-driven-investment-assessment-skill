@@ -1,0 +1,6 @@
+interface:
+  display_name: "事件驱动投资评估"
+  short_description: "评估事件对股票和大类资产影响"
+  default_prompt: "Use $event-driven-investment-assessment to analyze how a market event may affect a target stock and related asset classes."
+policy:
+  allow_implicit_invocation: true
